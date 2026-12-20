@@ -436,6 +436,8 @@
     var opens = withPics.filter(function(s){ return !P[s].notFirst; }); if(!opens.length) opens = withPics;   // notFirst: never opens a visit
     var firsts = opens.filter(function(s){ return s !== last; }); if(!firsts.length) firsts = opens;
     var first = firsts[Math.floor(Math.random() * firsts.length)];
+    // opensHome (his ask, 2026-12-19: "starts with anticlastic surfaces"): that project opens every visit instead
+    var fixed = withPics.filter(function(s){ return P[s].opensHome; }); if(fixed.length) first = fixed[0];
     // coming back from a project (a click outside its pictures, or Esc): /?at=<slug> opens on that project, so the visit
     // carries on scrolling from there (his note, 2026-10-29); the address is then cleaned
     var back = backTo || Q.get('at');

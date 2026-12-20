@@ -32,6 +32,7 @@
     hide      optional: pictures kept in the lists but not shown, e.g. ["img/x/b.jpg"]
     firstNote optional: true lets the opening picture carry its note (otherwise notes[0] is never shown)
     notFirst  true: the home never opens a visit on this project (it still comes up as you scroll)
+    opensHome true: every visit to the home opens on this project (instead of a random one); delete the line to go back to random
     notHome   true: the project's pictures stay off the home (its mark and page stay); delete the line to bring it back
 
   Drop image files into public/img/<slug>/ and reference them here.
@@ -152,6 +153,7 @@ window.PROJECTS = {
     ]
   },
   "anticlastic-roof-structure": {
+    opensHome: true,   // the home always opens on Anticlastic Surfaces (his ask, 2026-12-19)
     title: "Anticlastic Surfaces", group: "Research", hue: 8,
     // notes beside the pictures, one per picture as shown (hero first), his own sentences from the text below, word
     // for word (his ask, 2026-11-09: "the small tag descriptions next to the images explaining the project"); "" = none

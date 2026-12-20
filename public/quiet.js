@@ -218,6 +218,11 @@
     document.body.setAttribute('data-page', page); PAGE = page;
     build();
   }
+  // the name logo: a plain click marks that the next home load came from the logo (see opensHome in buildRollOne)
+  document.addEventListener('click', function(e){
+    var a = e.target.closest && e.target.closest('.gv-mark'); if(!a || e.metaKey || e.ctrlKey || e.shiftKey || e.button) return;
+    try { sessionStorage.setItem('gc-logo', '1'); } catch(err){}
+  }, true);
   function goHome(slug){ swap('/', 'home', function(){ document.title = HOME_TITLE; buildRollOne(slug); }); }
   function goProject(s){ swap(quietHref(s), 'project', function(){ buildQuietProject(s, 0); }); }
   // back into the previous project at its end, on its gallery (the &gend=loop trial: scrolling up from a first picture)
@@ -436,8 +441,11 @@
     var opens = withPics.filter(function(s){ return !P[s].notFirst; }); if(!opens.length) opens = withPics;   // notFirst: never opens a visit
     var firsts = opens.filter(function(s){ return s !== last; }); if(!firsts.length) firsts = opens;
     var first = firsts[Math.floor(Math.random() * firsts.length)];
-    // opensHome (his ask, 2026-12-19: "starts with anticlastic surfaces"): that project opens every visit instead
-    var fixed = withPics.filter(function(s){ return P[s].opensHome; }); if(fixed.length) first = fixed[0];
+    // opensHome (his ask, 2026-12-19: "starts with anticlastic surfaces"): a visit that comes in by the link opens on that
+    // project; a click on his name logo still gives a random one (his note: "if they click the logo name it shows a
+    // project at random"). The logo is a plain link to /, so its click leaves a one-time flag (gc-logo) for this load
+    var byLogo = false; try { byLogo = sessionStorage.getItem('gc-logo') === '1'; sessionStorage.removeItem('gc-logo'); } catch(e){}
+    var fixed = withPics.filter(function(s){ return P[s].opensHome; }); if(fixed.length && !byLogo) first = fixed[0];
     // coming back from a project (a click outside its pictures, or Esc): /?at=<slug> opens on that project, so the visit
     // carries on scrolling from there (his note, 2026-10-29); the address is then cleaned
     var back = backTo || Q.get('at');

@@ -102,8 +102,10 @@ window.PROJECTS = {
         // the five diagrams, no references); the sheet still shows only the five diagrams. Since 2026-11-09 ~3:50am NY
         // (his ask): the brownstones at 85% and the diagrams at 120% on the same sheet (tenement-diagram-2.webp).
         // Since 2026-12-23 (his ask) the brownstones are replaced by his blueprint of the old tenement plan (Tenement_Old.png),
-        // at the brownstones' height, same gap to the diagrams, the set recentred (tenement-blueprint.webp)
-      {src: "img/social-sanctuary/tenement-blueprint.webp", drawing: true, sheet: .6, sheetSrc: "img/social-sanctuary/sheet-diagram-2.webp", caption: "Original tenement plan and underspecificity diagram"},
+        // at the brownstones' height, same gap to the diagrams, the set recentred (tenement-blueprint.webp). Later that day
+        // (his ask): dashed lines from the blueprint's rear and front walls to the first plan's, gap widened for them
+        // (tenement-blueprint-lines.webp)
+      {src: "img/social-sanctuary/tenement-blueprint-lines.webp", drawing: true, sheet: .6, sheetSrc: "img/social-sanctuary/sheet-diagram-2.webp", caption: "Original tenement plan and underspecificity diagram"},
         // his artboard: neighbourhood map with the site, then the block plan; full width kept, the white above and below
         // cropped off so the tag sits beside the map (his ask, 2026-11-06)
       {src: "img/social-sanctuary/site-context.webp", drawing: true, scale: .75, caption: "Site in the East Village"},

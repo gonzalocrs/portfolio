@@ -82,8 +82,8 @@ window.PROJECTS = {
       "",
       "",
       // beside 00 Idea (his ask 2026-12-24: the precedent tenement subdivided then into a co-op, how scarce and important its
-      // social spaces are for people new to the city, then Constant and Pask), from his "Sanctuary MIDTERM" text
-      {text: "The precedent: a tenement near the site, subdivided in the 1990s, then divided again into co-op housing around 2010. Its residents avoided the corridors; only the stoop and the porch were truly shared, scarce spaces of belonging for people new to the city. From this study, and drawing on Constant’s New Babylon and Gordon Pask’s cybernetic theory, the project asks how these layouts might be rethought to invite encounters without forcing them, leaving space for residents to shape as their needs and communities evolve.", side: "right"},
+      // social spaces are for people new to the city, then Constant and Pask); his own final wording, word for word
+      {text: "Precedent. A tenement near the site, subdivided in the 1990s, then divided again into co-op housing around 2010. Only the stoop and the porch were truly shared, scarce spaces of belonging for people new to the city. Drawing on Constant’s New Babylon and Gordon Pask’s cybernetic theory, the project asks how these layouts might be rethought to invite encounters without forcing them, leaving space for residents to shape as their needs and communities evolve.", side: "right"},
       {text: "A through-block site in New York’s East Village.", side: "right"},
       "",   // the massing drawing (2026-12-24): no note
       "Beneath the cantilevered housing, workshops, learning incubators, and a market connect residents with the surrounding neighborhood.",

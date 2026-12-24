@@ -87,6 +87,7 @@ window.PROJECTS = {
       {text: "A through-block site in New York’s East Village.", side: "right"},
       // beside 01 Massing (his ask 2026-12-24: "Idea." + the stair as a social connector and the social clouds)
       {lead: "Housing as social infrastructure.", text: "A diagonal dog-leg stair slices through the stepped mass, the project’s primary social connector. Moving along it becomes a dérive, after Constant: a route shaped by encounter rather than destination. Around it, social clouds follow Pask’s underspecified design, key aspects deliberately left incomplete so that meaning, function and behavior emerge through interactions over time.", side: "right"},
+      "",   // the site / roof plan (2026-12-24): no note
       "Beneath the cantilevered housing, workshops, learning incubators, and a market connect residents with the surrounding neighborhood.",
       "A diagonal dog-leg stair organizes the building, connecting residential levels with shared terraces, gardens, and cultural spaces.",
       "Collective housing for newly arrived immigrants and refugees.",
@@ -116,6 +117,7 @@ window.PROJECTS = {
         // cropped off so the tag sits beside the map (his ask, 2026-11-06)
       {src: "img/social-sanctuary/site-context.webp", drawing: true, scale: .75, caption: "Site in the East Village"},
       {src: "img/social-sanctuary/massing.png", drawing: true, sheetSrc: "img/social-sanctuary/sheet-massing.webp", caption: "Massing: permitted block, step, cut, social clouds"},
+      {src: "img/social-sanctuary/site-roof-plan.png", drawing: true, caption: "Site and roof plan"},   // his "02_Site roof plan 6", after the massing (his ask 2026-12-24)
       {src: "img/social-sanctuary/plan-first-floor.png", drawing: true, caption: "First floor plan"},
       {src: "img/social-sanctuary/plan-fourth-floor.png", drawing: true, caption: "Fourth floor plan"},
       {src: "img/social-sanctuary/plan-typical-floor.png", drawing: true, caption: "Typical floor plan"},

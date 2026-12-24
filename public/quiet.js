@@ -29,7 +29,7 @@
         var s = (tv && it.trial[tv]) || (it.src && web(it.src));
         if(!s || seen[s]) return; seen[s] = 1;
         var dr = isDrawing(it);
-        out.push({src: s, drawing: dr, sheet: it.sheet, sheetSrc: it.sheetSrc, fitAs: it.fitAs, scale: it.scale, centred: it.centred, kind: dr ? 'drawing' : /\/physical\//.test(s) ? 'physical' : 'photo', caption: it.caption || '', link: it.link});
+        out.push({src: s, drawing: dr, sheet: it.sheet, sheetSrc: it.sheetSrc, fitAs: it.fitAs, scale: it.scale, centred: it.centred, whole: it.whole, kind: dr ? 'drawing' : /\/physical\//.test(s) ? 'physical' : 'photo', caption: it.caption || '', link: it.link});
       });
     });
     // order: the pictures' order set by hand, hero and diagram included (Sierra Hotel, his numbering 2026-11-06); any
@@ -668,6 +668,7 @@
       if(im._ink) return im._ink;
       var all = {l: 0, t: 0, r: 1, b: 1};
       if(!im.complete || !im.naturalWidth) return all;
+      if(im._whole){ im._ink = {l: 0, t: 0, r: 1, b: 1, framed: true}; return im._ink; }
       try {
         var W = Math.min(400, im.naturalWidth), H = Math.max(1, Math.round(W * im.naturalHeight / im.naturalWidth));
         var c = document.createElement('canvas'); c.width = W; c.height = H;
@@ -954,6 +955,9 @@
         var f = el('figure', 'qf', L);
         if(it){
           var im = el('img', '', f); im.alt = it.caption || p.title; im.src = it.src;
+          // whole: the note clears the file's own edge, not just its darker lines (East 5th's plans, whose faint dashed lot
+          // lines frame the drawing; his note 2026-12-24: "text is not invading it")
+          im._whole = it.whole;
           // a link under the picture (Urba's website under its mark, his ask 2026-11-06)
           if(it.link){ var lk = el('a', 'qf-link', f, it.link.text || it.link.href); lk.href = it.link.href; lk.target = '_blank'; lk.rel = 'noopener';
             ['click', 'pointerdown', 'mousedown', 'touchstart'].forEach(function(t){ lk.addEventListener(t, function(e){ e.stopPropagation(); }); }); }

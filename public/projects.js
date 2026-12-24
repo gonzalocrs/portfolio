@@ -88,12 +88,12 @@ window.PROJECTS = {
       // beside 01 Massing (his ask 2026-12-24: "Idea." + the stair as a social connector and the social clouds)
       {lead: "Housing as social infrastructure.", text: "A diagonal dog-leg stair slices through the stepped mass, the project’s primary social connector. Moving along it becomes a dérive, after Constant: a route shaped by encounter rather than destination. Around it, social clouds follow Pask’s underspecified design, key aspects deliberately left incomplete so that meaning, function and behavior emerge through interactions over time.", side: "right"},
       "",   // the site / roof plan (2026-12-24): no note
+      "Together, these spaces provide a framework for newcomers to establish roots, support one another, and participate in the life of the city.",   // moved with the E 5th St elevation (2026-12-24)
       "Beneath the cantilevered housing, workshops, learning incubators, and a market connect residents with the surrounding neighborhood.",
       "A diagonal dog-leg stair organizes the building, connecting residential levels with shared terraces, gardens, and cultural spaces.",
       "Collective housing for newly arrived immigrants and refugees.",
       "",
       "Its landings and adjoining spaces turn everyday movement into opportunities for conversation and exchange.",
-      "Together, these spaces provide a framework for newcomers to establish roots, support one another, and participate in the life of the city.",
       "",
       ""
     ],
@@ -118,12 +118,12 @@ window.PROJECTS = {
       {src: "img/social-sanctuary/site-context.webp", drawing: true, scale: .75, caption: "Site in the East Village"},
       {src: "img/social-sanctuary/massing.png", drawing: true, sheetSrc: "img/social-sanctuary/sheet-massing.webp", caption: "Massing: permitted block, step, cut, social clouds"},
       {src: "img/social-sanctuary/site-roof-plan.png", drawing: true, caption: "Site and roof plan"},   // his "02_Site roof plan 6", after the massing (his ask 2026-12-24)
-      {src: "img/social-sanctuary/plan-first-floor.png", drawing: true, caption: "First floor plan"},
-      {src: "img/social-sanctuary/plan-fourth-floor.png", drawing: true, caption: "Fourth floor plan"},
-      {src: "img/social-sanctuary/plan-typical-floor.png", drawing: true, caption: "Typical floor plan"},
+      {src: "img/social-sanctuary/facade-e5th.png", drawing: true, caption: "E 5th St elevation"},   // his "03_Facade E 5th St 8 tone, without people", after the site / roof plan (his asks 2026-12-24)
+      {src: "img/social-sanctuary/plan-first-floor.png", drawing: true, whole: true, caption: "First floor plan"},   // the cars on its left taken out (his ask 2026-12-24; original in project files east-5th/site-drawings-2026-12-24/)
+      {src: "img/social-sanctuary/plan-fourth-floor.png", drawing: true, whole: true, caption: "Fourth floor plan"},
+      {src: "img/social-sanctuary/plan-typical-floor.png", drawing: true, whole: true, caption: "Typical floor plan"},
       {src: "img/social-sanctuary/model-1.jpg", caption: "Physical model"},
       {src: "img/social-sanctuary/section-ns.png", drawing: true, caption: "Section N-S"},   // his "04_Section N-S 13", replacing section-ns-c.png (his ask 2026-12-24)
-      {src: "img/social-sanctuary/facade-e5th.png", drawing: true, caption: "E 5th St elevation"},   // his "03_Facade E 5th St 8 tone", in place of the east-west section (his ask 2026-12-24)
         // the second model photo just before the aerial render (his call, 2026-11-06)
       {src: "img/social-sanctuary/model-2.jpg", caption: "Physical model"},
       // his new aerial render (Image2_5, 2026-11-06), replacing the earlier one

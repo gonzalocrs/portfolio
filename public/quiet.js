@@ -556,7 +556,7 @@
       // references slide, his ask 2026-11-06)
       // never on the opening picture (his note, 2026-11-09: "the starting image here shouldn't have a foot note"), unless
       // the project says firstNote: true (Joint and Open Assembly, his ask the same night: "bring back the note in this two")
-      (p.notes || []).forEach(function(t, i){ if((!i && !p.firstNote) || !all[i] || !t) return; if(typeof t === 'object'){ all[i].note = t.text; all[i].noteSide = t.side; all[i].noteW = t.width; } else all[i].note = t; });
+      (p.notes || []).forEach(function(t, i){ if((!i && !p.firstNote) || !all[i] || !t) return; if(typeof t === 'object'){ all[i].note = t.text; all[i].noteLead = t.lead; all[i].noteSide = t.side; all[i].noteW = t.width; } else all[i].note = t; });
     }
     var n = Math.max(1, all.length);
     var i0 = SLUGS.indexOf(slug); CUR = slug;
@@ -970,6 +970,8 @@
             // beside: a narrow column left of the picture, its last line on the picture's bottom edge; under the picture
             // when there isn't room beside it
             var nt = el('p', 'qn qn-side', L, it.note);
+            // lead: a first word set in bold before the note (East 5th's "Precedent.", his ask 2026-12-24)
+            if(it.noteLead){ nt.insertBefore(document.createTextNode(' '), nt.firstChild); nt.insertBefore(el('strong', 'qn-lead', null, it.noteLead), nt.firstChild); }
             fit = function(){
               var r = im.getBoundingClientRect(), lr = L.getBoundingClientRect(), rem = parseFloat(getComputedStyle(document.documentElement).fontSize) || 16;
               if(!r.width) return;

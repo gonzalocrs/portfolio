@@ -81,10 +81,10 @@ window.PROJECTS = {
     notes: [
       "",
       "",
+      {text: "A through-block site in New York’s East Village.", side: "right"},
       // beside 00 Idea (his ask 2026-12-24: the precedent tenement subdivided then into a co-op, how scarce and important its
       // social spaces are for people new to the city, then Constant and Pask); his own final wording, word for word
       {lead: "Precedent.", text: "A tenement near the site, subdivided in the 1990s, then divided again into co-op housing around 2010. Only the stoop and the porch were truly shared, scarce spaces of belonging for people new to the city. Drawing on Constant’s New Babylon and Gordon Pask’s cybernetic theory, the project asks how these layouts might be rethought to invite encounters without forcing them, leaving space for residents to shape as their needs and communities evolve.", side: "right"},
-      {text: "A through-block site in New York’s East Village.", side: "right"},
       // beside 01 Massing (his ask 2026-12-24: "Idea." + the stair as a social connector and the social clouds)
       {lead: "Housing as social infrastructure.", text: "A diagonal dog-leg stair slices through the stepped mass, the project’s primary social connector. Moving along it becomes a dérive, after Constant: a route shaped by encounter rather than destination. Around it, social clouds follow Pask’s underspecified design, key aspects deliberately left incomplete so that meaning, function and behavior emerge through interactions over time.", side: "right"},
       "",   // the site / roof plan (2026-12-24): no note
@@ -112,10 +112,10 @@ window.PROJECTS = {
         // (tenement-blueprint-lines.webp)
         // Since 2026-12-24 (his ask) his "00_Idea, style 21 no sentence" replaces the tenement sheet (tenement-blueprint-lines.webp
         // kept), then the site plan, then his "01_Massing, black and white 7"; the gallery sheet shows each cropped to its ink
+      {src: "img/social-sanctuary/site-context.webp", drawing: true, scale: .75, caption: "Site in the East Village"},
       {src: "img/social-sanctuary/idea.png", drawing: true, sheetSrc: "img/social-sanctuary/sheet-idea.webp", caption: "Subdivided tenement, co-op housing and unspecified spaces"},
         // his artboard: neighbourhood map with the site, then the block plan; full width kept, the white above and below
         // cropped off so the tag sits beside the map (his ask, 2026-11-06)
-      {src: "img/social-sanctuary/site-context.webp", drawing: true, scale: .75, caption: "Site in the East Village"},
       {src: "img/social-sanctuary/massing.png", drawing: true, sheetSrc: "img/social-sanctuary/sheet-massing.webp", caption: "Massing: permitted block, step, cut, social clouds"},
       {src: "img/social-sanctuary/site-roof-plan.png", drawing: true, caption: "Site and roof plan"},   // his "02_Site roof plan 6", after the massing (his ask 2026-12-24)
       {src: "img/social-sanctuary/facade-e5th.png", drawing: true, caption: "E 5th St elevation"},   // his "03_Facade E 5th St 8 tone, without people", after the site / roof plan (his asks 2026-12-24)

@@ -81,8 +81,9 @@ window.PROJECTS = {
     notes: [
       "",
       "",
-      // beside 00 Idea (his ask 2026-12-24 "this text needs to be better"; was his sentence from the text above)
-      {text: "From a subdivided tenement in the 1990s, to co-op housing around 2010, to unspecified spaces. Drawing on Constant’s New Babylon and Gordon Pask’s underspecified design, the project leaves domestic and shared space open to interpretation, so residents can shape it as their needs and communities evolve.", side: "right"},
+      // beside 00 Idea (his ask 2026-12-24: the precedent tenement subdivided then into a co-op, how scarce and important its
+      // social spaces are for people new to the city, then Constant and Pask), from his "Sanctuary MIDTERM" text
+      {text: "A tenement subdivided in the 1990s, then divided again into co-op housing around 2010. Its residents avoided the corridors; only the stoop and the porch were truly shared, scarce spaces of belonging for people new to the city. Drawing on Constant’s New Babylon and Gordon Pask’s cybernetic theory, the project leaves such spaces underspecified, for residents to shape as their needs and communities evolve.", side: "right"},
       {text: "A through-block site in New York’s East Village.", side: "right"},
       "",   // the massing drawing (2026-12-24): no note
       "Beneath the cantilevered housing, workshops, learning incubators, and a market connect residents with the surrounding neighborhood.",

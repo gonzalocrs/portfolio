@@ -83,6 +83,7 @@ window.PROJECTS = {
       "",
       {text: "Drawing on Constant’s New Babylon and Gordon Pask’s concept of underspecified design, it leaves aspects of domestic and shared space open to interpretation, allowing residents to shape their surroundings as their needs and communities evolve.", side: "right"},
       {text: "A through-block site in New York’s East Village.", side: "right"},
+      "",   // the massing drawing (2026-12-24): no note
       "Beneath the cantilevered housing, workshops, learning incubators, and a market connect residents with the surrounding neighborhood.",
       "A diagonal dog-leg stair organizes the building, connecting residential levels with shared terraces, gardens, and cultural spaces.",
       "Collective housing for newly arrived immigrants and refugees.",
@@ -105,10 +106,13 @@ window.PROJECTS = {
         // at the brownstones' height, same gap to the diagrams, the set recentred (tenement-blueprint.webp). Later that day
         // (his ask): dashed lines from the blueprint's rear and front walls to the first plan's, gap widened for them
         // (tenement-blueprint-lines.webp)
-      {src: "img/social-sanctuary/tenement-blueprint-lines.webp", drawing: true, sheet: .6, sheetSrc: "img/social-sanctuary/sheet-diagram-2.webp", caption: "Original tenement plan and underspecificity diagram"},
+        // Since 2026-12-24 (his ask) his "00_Idea, style 21 no sentence" replaces the tenement sheet (tenement-blueprint-lines.webp
+        // kept), then the site plan, then his "01_Massing, black and white 7"; the gallery sheet shows each cropped to its ink
+      {src: "img/social-sanctuary/idea.png", drawing: true, sheetSrc: "img/social-sanctuary/sheet-idea.webp", caption: "Subdivided tenement, co-op housing and unspecified spaces"},
         // his artboard: neighbourhood map with the site, then the block plan; full width kept, the white above and below
         // cropped off so the tag sits beside the map (his ask, 2026-11-06)
       {src: "img/social-sanctuary/site-context.webp", drawing: true, scale: .75, caption: "Site in the East Village"},
+      {src: "img/social-sanctuary/massing.png", drawing: true, sheetSrc: "img/social-sanctuary/sheet-massing.webp", caption: "Massing: permitted block, step, cut, social clouds"},
       {src: "img/social-sanctuary/plan-first-floor.png", drawing: true, caption: "First floor plan"},
       {src: "img/social-sanctuary/plan-fourth-floor.png", drawing: true, caption: "Fourth floor plan"},
       {src: "img/social-sanctuary/plan-typical-floor.png", drawing: true, caption: "Typical floor plan"},

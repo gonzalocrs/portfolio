@@ -122,8 +122,8 @@ window.PROJECTS = {
       {src: "img/social-sanctuary/plan-fourth-floor.png", drawing: true, caption: "Fourth floor plan"},
       {src: "img/social-sanctuary/plan-typical-floor.png", drawing: true, caption: "Typical floor plan"},
       {src: "img/social-sanctuary/model-1.jpg", caption: "Physical model"},
-      {src: "img/social-sanctuary/section-ns-c.png", drawing: true, caption: "Section north-south"},   // cropped at his red lines, the buildings behind faded (2026-11-09)
-      {src: "img/social-sanctuary/section-ew.webp", drawing: true, caption: "Section east-west"},   // his new export (Artboard 1, context buildings faint), 2026-11-13
+      {src: "img/social-sanctuary/section-ns.png", drawing: true, caption: "Section N-S"},   // his "04_Section N-S 13", replacing section-ns-c.png (his ask 2026-12-24)
+      {src: "img/social-sanctuary/facade-e5th.png", drawing: true, caption: "E 5th St elevation"},   // his "03_Facade E 5th St 8 tone", in place of the east-west section (his ask 2026-12-24)
         // the second model photo just before the aerial render (his call, 2026-11-06)
       {src: "img/social-sanctuary/model-2.jpg", caption: "Physical model"},
       // his new aerial render (Image2_5, 2026-11-06), replacing the earlier one

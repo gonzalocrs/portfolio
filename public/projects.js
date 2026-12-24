@@ -81,7 +81,8 @@ window.PROJECTS = {
     notes: [
       "",
       "",
-      {text: "Drawing on Constant’s New Babylon and Gordon Pask’s concept of underspecified design, it leaves aspects of domestic and shared space open to interpretation, allowing residents to shape their surroundings as their needs and communities evolve.", side: "right"},
+      // beside 00 Idea (his ask 2026-12-24 "this text needs to be better"; was his sentence from the text above)
+      {text: "From a subdivided tenement in the 1990s, to co-op housing around 2010, to unspecified spaces. Drawing on Constant’s New Babylon and Gordon Pask’s underspecified design, the project leaves domestic and shared space open to interpretation, so residents can shape it as their needs and communities evolve.", side: "right"},
       {text: "A through-block site in New York’s East Village.", side: "right"},
       "",   // the massing drawing (2026-12-24): no note
       "Beneath the cantilevered housing, workshops, learning incubators, and a market connect residents with the surrounding neighborhood.",

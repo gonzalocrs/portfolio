@@ -410,6 +410,8 @@
     function show(i, d){
       if(!seq.length) return;
       i = (i + seq.length) % seq.length;
+      // a step while another project's picture is up on hover: that picture leaves as the old one, the hidden current goes
+      if(peekEl){ if(curEl) curEl.remove(); curEl = peekEl; peekEl = null; peekSlug = null; curEl.classList.remove('qo-peek'); }
       var o = seq[i], old = curEl;
       if(old){ old.classList.remove('in'); old.classList.add('out', d < 0 ? 'down' : 'up'); setTimeout(function(){ old.remove(); }, 1100); }
       var f = el('figure', 'qo-fig' + (d < 0 ? ' from-up' : ''), st); f.o = o;
@@ -426,6 +428,35 @@
     // between steps; when steps follow each other closely the pictures pass quickly (short fades), and once the scroll
     // stops the page goes back to the slow opening for the next step
     var flipping = false, flipT = 0;
+    // pointing at another project's name in the index shows its picture for as long as the pointer stays on it; moving
+    // off the names brings back the picture that was up (his ask, 2026-12-26: "if i hover over a project it will switch the
+    // image momentarily if i move away goes back to the current project"). A quick fade, not the opening of a step; the
+    // place in the sequence does not change, so the next scroll goes on from the project that was up
+    var peekEl = null, peekSlug = null, pointed = null;
+    function peek(s){
+      if(!curEl || s === peekSlug) return;
+      if(s === curEl.o.slug) s = null;
+      var gone = peekEl; peekEl = null; peekSlug = s;
+      if(gone){ gone.classList.remove('in'); gone.classList.add('qo-peek-out'); setTimeout(function(){ gone.remove(); }, 400); }
+      if(!s){ curEl.classList.remove('qo-hush'); night(P[curEl.o.slug].dark); return; }
+      var o = seq.filter(function(x){ return x.slug === s; })[0]; if(!o){ peekSlug = null; curEl.classList.remove('qo-hush'); return; }
+      curEl.classList.add('qo-hush');
+      var f = el('figure', 'qo-fig qo-peek', st); f.o = o;
+      var im = el('img', '', f); im.alt = o.it.caption || P[s].title; im.src = o.it.src;
+      f.addEventListener('click', function(){ into(im, s, o.k0); });
+      place(f, o);
+      requestAnimationFrame(function(){ requestAnimationFrame(function(){ f.classList.add('in'); }); });
+      peekEl = f; night(P[s].dark);
+    }
+    // the name pointed at: the row the index lights (.hv-pt) while the pointer is on the names (.qz); acted on only when
+    // it changes, so a step with the pointer resting on a name does not bring that name's picture straight back
+    function pointAt(){
+      if(PAGE !== 'home' || !nav.isConnected) return;
+      var m = nav.classList.contains('qz') ? nav.querySelector('.qk.hv-pt') : null, s = m ? m.slug : null;
+      if(s === pointed) return;
+      pointed = s; peek(s);
+    }
+    new MutationObserver(pointAt).observe(nav, {subtree: true, attributes: true, attributeFilter: ['class']});
     function step(d){
       var now = Date.now(); if(now - lastStep < 340) return false;
       flipping = now - lastStep < 900; lastStep = now;
@@ -497,7 +528,8 @@
       m.addEventListener('click', function(e){
         if(e.metaKey || e.ctrlKey || e.shiftKey || e.button) return;
         e.preventDefault();
-        if(curEl && curEl.o.slug === m.slug) into(curEl.querySelector('img'), m.slug, curEl.o.k0);
+        if(peekEl && peekEl.o.slug === m.slug) into(peekEl.querySelector('img'), m.slug, peekEl.o.k0);
+        else if(curEl && curEl.o.slug === m.slug) into(curEl.querySelector('img'), m.slug, curEl.o.k0);
         else goProject(m.slug);
       });
     });
@@ -537,7 +569,7 @@
       var d = Math.abs(dy) > Math.abs(dx) ? dy : dx;
       if(Math.abs(d) > 35) step(d < 0 ? 1 : -1);
     }, {passive: true});
-    on(window, 'resize', function(){ if(PAGE === 'home' && curEl) place(curEl, curEl.o); });
+    on(window, 'resize', function(){ if(PAGE === 'home' && curEl) place(curEl, curEl.o); if(PAGE === 'home' && peekEl) place(peekEl, peekEl.o); });
   }
 
   // a project: the same marks, its own opened into one mark per picture; one picture at a time, as large as fits.

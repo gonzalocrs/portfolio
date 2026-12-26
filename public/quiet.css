@@ -232,6 +232,12 @@ body.l-quiet.qh-roll{height:auto;overflow:visible}
   .qh-one .qo-stage{touch-action:none}
 }
 .in-unveil .qo-fig.out img{clip-path:inset(0 0 0 0)}
+/* hovering another project's name (peek in buildRollOne): its picture fades in quickly over the hidden current one */
+.qo-fig.qo-peek,.qo-fig.qo-peek-out{transform:none;opacity:0;transition:opacity .35s ease}
+.qo-fig.qo-peek.in{opacity:1}
+.qo-fig.qo-peek-out{transition-duration:.25s;pointer-events:none}
+.in-unveil .qo-fig.qo-peek img,.in-unveil .qo-fig.qo-peek-out img{clip-path:none;transition:none}
+.qo-fig.in.qo-hush{opacity:0;transition:opacity .25s ease;pointer-events:none}
 /* flipping through (a long scroll): the pictures pass quickly, like records */
 .qo-flip .qo-fig{transition-duration:.45s}
 .qo-flip.in-unveil .qo-fig img{transition-duration:.35s}

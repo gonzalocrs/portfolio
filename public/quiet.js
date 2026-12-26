@@ -432,14 +432,22 @@
     // off the names brings back the picture that was up (his ask, 2026-12-26: "if i hover over a project it will switch the
     // image momentarily if i move away goes back to the current project"). A quick fade, not the opening of a step; the
     // place in the sequence does not change, so the next scroll goes on from the project that was up
-    var peekEl = null, peekSlug = null, pointed = null;
+    var peekEl = null, peekSlug = null, pointed = null, offHome = {};
+    // the projects kept off the home's pictures (notHome) still show their first picture while pointed at (his note,
+    // 2026-12-26: "outer dock and urba inmobiliaria previews are not working"); they stay out of the scroll
+    SLUGS.filter(function(s){ return P[s].notHome && pictures(s).length; }).forEach(function(s){
+      loadAll(pictures(s).slice(0, 1)).then(function(got){
+        var g = got[0]; if(!g) return;
+        offHome[s] = {it: g.it, r: g.r, slug: s, k: 0, k0: 0, n: 1, side: 'm', w: g.r >= 1.15 ? 62 : 44, pw: 86, off: .06, y: .45};
+      });
+    });
     function peek(s){
       if(!curEl || s === peekSlug) return;
       if(s === curEl.o.slug) s = null;
       var gone = peekEl; peekEl = null; peekSlug = s;
       if(gone){ gone.classList.remove('in'); gone.classList.add('qo-peek-out'); setTimeout(function(){ gone.remove(); }, 400); }
       if(!s){ curEl.classList.remove('qo-hush'); night(P[curEl.o.slug].dark); return; }
-      var o = seq.filter(function(x){ return x.slug === s; })[0]; if(!o){ peekSlug = null; curEl.classList.remove('qo-hush'); return; }
+      var o = seq.filter(function(x){ return x.slug === s; })[0] || offHome[s]; if(!o){ peekSlug = null; curEl.classList.remove('qo-hush'); return; }
       curEl.classList.add('qo-hush');
       var f = el('figure', 'qo-fig qo-peek', st); f.o = o;
       var im = el('img', '', f); im.alt = o.it.caption || P[s].title; im.src = o.it.src;

@@ -663,7 +663,13 @@
     for(var k = 0; k < n; k++){ (function(k){ var b = el('button', 'qs', subs); b.type = 'button'; el('i', '', b); b.setAttribute('aria-label', 'Picture ' + (k + 1)); b.addEventListener('click', function(){ go(k); }); dots.push(b); })(k); }
     // a short status beside the first picture's mark, there from the start, without the + (his ask, 2026-12-26, on Outer
     // Dock: "add this in preparation ... even before pressing the +"): status: "In preparation." in projects.js
-    if(p.status && dots[0]) el('span', 'qs-status', dots[0], p.status);
+    // set in the place-and-year type (mono capitals) and starting on the title's left edge, as the words do (his note,
+    // 2026-12-26: "should be aligned to this text. and put it in full caps")
+    if(p.status && dots[0]){
+      var stt = el('span', 'qs-status k', dots[0], p.status), ttl = me.querySelector('span');
+      var lineUp = function(){ if(!stt.isConnected || !ttl) return; stt.style.left = Math.round(ttl.getBoundingClientRect().left - dots[0].getBoundingClientRect().left) + 'px'; };
+      lineUp(); requestAnimationFrame(lineUp); if(document.fonts) document.fonts.ready.then(lineUp); on(window, 'resize', lineUp);
+    }
     // the words, behind the "+", opened one of four ways (&d=, see the CSS); on a phone always the floating card
     // under (mockup, 2026-10-29, his idea: "when i hit the + the title goes up, the lines also shift up like selecting a
     // record ... and the description appears below", so the picture is never moved or resized): the default on this

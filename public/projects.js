@@ -44,7 +44,7 @@ window.PROJECTS = {
     // this image as cover"); place, year and words still to come from him
     notHome: true,   // off the home pictures until the work is all in, as Outer Dock (it still shows while pointed at)
     notFirst: true,
-    title: "Amor Mundi 2", group: "Unbuilt", hue: 280, dark: true,
+    title: "Amor Mundi 2", group: "Unbuilt", hue: 280,   // white page (his call, 2026-12-26)
     status: "In preparation.",
     text: ["In preparation."],
     hero: "img/amor-mundi-2/axon-wormview.webp"   // his stippled axonometric (axon_wormview_final.png, 5298 px, sent as 3000 px WebP)

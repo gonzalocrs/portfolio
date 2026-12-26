@@ -34,6 +34,7 @@
     notFirst  true: the home never opens a visit on this project (it still comes up as you scroll)
     opensHome true: every visit to the home opens on this project (instead of a random one); delete the line to go back to random
     status    a short line beside the first picture's mark in the project's index, shown without the + ("In preparation.")
+    heroScale shows the hero smaller than the space allows (.75 = 25% smaller), as `scale` does for a grid picture
     notHome   true: the project's pictures stay off the home (its mark and page stay); delete the line to bring it back
 
   Drop image files into public/img/<slug>/ and reference them here.
@@ -47,6 +48,7 @@ window.PROJECTS = {
     title: "Amor Mundi 2", group: "Unbuilt", hue: 280,   // white page (his call, 2026-12-26)
     status: "In preparation.",
     text: ["In preparation."],
+    heroScale: .75,   // shown 25% smaller (his ask, 2026-12-26)
     hero: "img/amor-mundi-2/axon-wormview.webp"   // his stippled axonometric (axon_wormview_final.png, 5298 px, sent as 3000 px WebP)
   },
   "the-outermost-dock": {

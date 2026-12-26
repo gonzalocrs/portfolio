@@ -22,7 +22,7 @@
     if(!physical.length && g.physical) physical = g.physical;
     // inOrder: the grid's own order after the hero, drawings and renders mixed (Joint, his order, 2026-10-29)
     if(p.inOrder && grid.length){ drawings = grid; physical = []; photos = []; }
-    [p.hero ? [{src: p.hero}] : [], p.diagram && p.diagram.src ? [{src: p.diagram.src, caption: p.diagram.caption, drawing: true}] : [], drawings, physical, photos].forEach(function(list){
+    [p.hero ? [{src: p.hero, scale: p.heroScale}] : [], p.diagram && p.diagram.src ? [{src: p.diagram.src, caption: p.diagram.caption, drawing: true}] : [], drawings, physical, photos].forEach(function(list){
       list.forEach(function(it){
         // a trial version of a picture by address (&tex=b..f on East 5th's references slide, 2026-11-06)
         var tv = it.trial && (location.search.match(/[?&](?:ref|tex)=([a-z])/) || [])[1];

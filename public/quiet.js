@@ -438,7 +438,12 @@
     SLUGS.filter(function(s){ return P[s].notHome && pictures(s).length; }).forEach(function(s){
       loadAll(pictures(s).slice(0, 1)).then(function(got){
         var g = got[0]; if(!g) return;
-        offHome[s] = {it: g.it, r: g.r, slug: s, k: 0, k0: 0, n: 1, side: 'm', w: g.r >= 1.15 ? 62 : 44, pw: 86, off: .06, y: .45};
+        // placed off-centre, sized and moved as the home's own pictures are (his note, 2026-12-26: "it should be as playful
+        // as East 5th or Open Assembly"), from a draw of its own so the home's sequence keeps its places
+        var h = 7; for(var c = 0; c < s.length; c++) h = (h * 31 + s.charCodeAt(c)) % 233280;
+        var rn = function(){ h = (h * 9301 + 49297) % 233280; return h / 233280; }, of = function(a){ return a[Math.floor(rn() * a.length)]; };
+        var r = g.r, w = r >= 1.6 ? of([62, 70, 78]) : r >= 1.15 ? of([50, 56, 62]) : r >= .85 ? of([40, 46]) : of([32, 38]);
+        offHome[s] = {it: g.it, r: r, slug: s, k: 0, k0: 0, n: 1, side: of(['l', 'r']), w: w, pw: of([78, 86, 94]), off: of([0, .06, .12]), y: of([.15, .35, .55, .8])};
       });
     });
     function peek(s){

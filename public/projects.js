@@ -39,6 +39,16 @@
   Drop image files into public/img/<slug>/ and reference them here.
 */
 window.PROJECTS = {
+  "amor-mundi-2": {
+    // new 2026-12-26 (his ask: "a new project on top of Outer Dock called Amor Mundi 2 and the same in preparation with
+    // this image as cover"); place, year and words still to come from him
+    notHome: true,   // off the home pictures until the work is all in, as Outer Dock (it still shows while pointed at)
+    notFirst: true,
+    title: "Amor Mundi 2", group: "Unbuilt", hue: 280, dark: true,
+    status: "In preparation.",
+    text: ["In preparation."],
+    hero: "img/amor-mundi-2/axon-wormview.webp"   // his stippled axonometric (axon_wormview_final.png, 5298 px, sent as 3000 px WebP)
+  },
   "the-outermost-dock": {
     notHome: true,   // off the home pictures until the work is all in (his ask, 2026-11-22)
     title: "Outer Dock", group: "Unbuilt", hue: 200,

@@ -42,12 +42,18 @@
 window.PROJECTS = {
   "amor-mundi-2": {
     // new 2026-12-26 (his ask: "a new project on top of Outer Dock called Amor Mundi 2 and the same in preparation with
-    // this image as cover"); place, year and words still to come from him
+    // this image as cover")
     notHome: true,   // off the home pictures until the work is all in, as Outer Dock (it still shows while pointed at)
     notFirst: true,
     title: "Amor Mundi 2", group: "Unbuilt", hue: 280,   // white page (his call, 2026-12-26)
     status: "In preparation.",
-    text: ["In preparation."],
+    kicker: "Ishigaki, Japan",   // year still to come from him
+    // his words and credits (2026-12-26), word for word; program still to come ("idk yet")
+    credits: [["Site", "Ishigaki, Japan"], ["Studio", "Columbia GSAPP"], ["Critic", "Jing Liu"]],
+    text: [
+      "A community center, a small cluster of buildings on Ishigaki Island, Japan. A kitchen/dining space, a study space, a living space, a bathhouse and two restrooms. Following the slope, changes in floor level frame the transition between spaces. The buildings are built with reinforced and 3d-printed concrete. A system for 3d printing concrete blocks was developed for the project, based on the constraints of using an existing on-island printer. The result is a shell which can be assembled without scaffolding, casting structural ribs through 3d-printed formwork integrated within the blocks.",
+      "In preparation."
+    ],
     heroScale: .75,   // shown 25% smaller (his ask, 2026-12-26)
     hero: "img/amor-mundi-2/axon-wormview.webp"   // his stippled axonometric (axon_wormview_final.png, 5298 px, sent as 3000 px WebP)
   },

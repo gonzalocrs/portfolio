@@ -661,6 +661,9 @@
     var subs = el('div', 'qp-subs', nav); nav.insertBefore(subs, me.nextSibling);
     var dots = [];
     for(var k = 0; k < n; k++){ (function(k){ var b = el('button', 'qs', subs); b.type = 'button'; el('i', '', b); b.setAttribute('aria-label', 'Picture ' + (k + 1)); b.addEventListener('click', function(){ go(k); }); dots.push(b); })(k); }
+    // a short status beside the first picture's mark, there from the start, without the + (his ask, 2026-12-26, on Outer
+    // Dock: "add this in preparation ... even before pressing the +"): status: "In preparation." in projects.js
+    if(p.status && dots[0]) el('span', 'qs-status', dots[0], p.status);
     // the words, behind the "+", opened one of four ways (&d=, see the CSS); on a phone always the floating card
     // under (mockup, 2026-10-29, his idea: "when i hit the + the title goes up, the lines also shift up like selecting a
     // record ... and the description appears below", so the picture is never moved or resized): the default on this

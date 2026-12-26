@@ -85,6 +85,9 @@
   .qs i{display:block;width:.6rem;height:1px;background:var(--faint);transition:width .5s cubic-bezier(.2,.7,.2,1),background .3s}
   .qs:hover i{width:1.1rem;background:var(--ink)}
   .qs.cur i{width:1.8rem;background:var(--ink)}
+  .qs-status{font-family:inherit;margin-left:.9rem;font-size:.72rem;font-weight:400;color:var(--mute);white-space:nowrap;letter-spacing:.01em;transition:opacity .3s}
+  .qp.open .qs-status{opacity:0}   /* the words say it once they are open */
+  @media (max-width:700px){ .qs-status{display:none} }   /* the phone's marks run in a row, no room beside them */
   .qp-plus{font-family:var(--mono);font-size:.95rem;line-height:1;color:var(--mute);padding:.2rem .3rem;margin-left:.25rem;transition:transform .4s ease,color .3s}
   .qp-plus:hover,.qp.open .qp-plus{color:var(--ink)}
   .qp.open .qp-plus{transform:rotate(45deg)}
